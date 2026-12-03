@@ -75,7 +75,11 @@ weeks. Every manual pass now runs ALL of these, not just tape + EDGAR:
    unlock · SpaceX Q3 earnings date (arms the 1.3B tranche) · Starship next
    flight · Anthropic IPO / S-1 timing · Grain 800 MHz / spectrum M&A ·
    SPCX analyst notes · Amazon / AWS: Anthropic capacity, re:Invent, Ergo
-   (added 2026-12-03 at Héctor's request).
+   (added 2026-12-03 at Héctor's request) · AI-driven cryptanalysis
+   disclosures and PQC mandates (SI companies incl. Anthropic; Alphabet,
+   Amazon; NSA/CISA/ONCD, NIST): record the driver only, no state effect
+   (ruling P2, 2026-12-03; the 12-02 ONCD–NSA–CISA joint statement on
+   "SI" cryptographic discoveries is the precedent).
 4. **Macro** — `fetch-macro` (TIPS 10y, VIX, Fed funds target upper bound);
    any change in the Fed target goes into `vix_trend` with its date.
 5. **Issuer debt facts** — `fire_sales.observables.issuer_debt_outstanding`
@@ -92,6 +96,14 @@ weeks. Every manual pass now runs ALL of these, not just tape + EDGAR:
    field escalates a mechanism, and `fetch-macro` does not refresh them.
 7. **Blind spots** — re-read `known_blind_spots` on each LIVE panel and date any
    change. These fields say what a state reading cannot see.
+   **Quantum computing (ruling P1, 2026-12-03).** QC is a separate chip and
+   programming stack from AI compute. On the node map, SpaceX, xAI and Tesla
+   have no QC activity found; Alphabet and Amazon run QPU programs; Nvidia
+   sits on the classical (GPU) side of hybrid QPU stacks. QC news is not a
+   `compute_revenue_dependency` observable unless it moves GPU or AI-cloud
+   demand. QC is not a node or gauge on this board (P3 ruled no). Basis:
+   Aurora quantum corpus, players note (branch p4-revision-final, b39d7b8).
+   Open: full-text search of the SpaceX S-1 for "quantum".
 
 ## Automation (daily systemd timer on Dalila)
 
