@@ -28,8 +28,14 @@ Rulings of 2026-11-23 (Héctor accepted the proposed defaults):
   (l) a realised cascade above the volume bar counts toward Fire Sales AMBER
   for 10 sessions after it ends · (m) 'debt coming due' = a holder put or a
   maturity within 12 months.
-Still NOT ruled: the liquidation-volume bar and the funding/OI 'stretched'
-levels; that threshold text stays qualitative until they are.
+Ruling of 2026-12-04 (Héctor accepted the proposed default, question (o)):
+  volume bar = $1.5B of liquidations in a 24h window, confirmed by two
+  independent aggregators (Q3); it is the bar for (l) and for RED's 'cascade
+  in progress'. 12-03 counts under (l) once a second independent source
+  confirms it; 12-03 is not RED (the flush retraced, funding did not go
+  deeply negative).
+Still NOT ruled: the funding/OI 'stretched' levels; that threshold text stays
+qualitative until they are.
 """
 
 # State vocabulary. Order matters for severity comparisons.
@@ -106,9 +112,11 @@ MECHANISMS = [
             "AMBER": "Elevated open interest with stretched funding, or a treasury "
                      "company trading below its holdings with debt coming due "
                      "(put or maturity within 12 months; (m), 2026-11-23), or a "
-                     "realised cascade above the volume bar within the last 10 "
-                     "sessions ((l), 2026-11-23).",
-            "RED": "A liquidation cascade in progress (volume bar not yet ruled), "
+                     "realised cascade above the volume bar ($1.5B in 24h on two "
+                     "independent aggregators; (o), 2026-12-04) within the last "
+                     "10 sessions ((l), 2026-11-23).",
+            "RED": "A liquidation cascade in progress above the volume bar ($1.5B in "
+                   "24h on two independent aggregators; (o), 2026-12-04), "
                    "or a filed forced sale by a treasury company.",
         },
     },
