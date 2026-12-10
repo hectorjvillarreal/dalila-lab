@@ -1012,7 +1012,10 @@
     "0001197649-26-000015",
     "0001197647-26-000015",
     "0001045810-26-000095",
-    "0001921094-26-001293"
+    "0001921094-26-001293",
+    "0001045810-26-000100",
+    "0001045810-26-000101",
+    "0001818224-26-000008"
   ],
   "holdings": {
     "period": "2026-09-30",
@@ -1061,42 +1064,43 @@
     }
   },
   "tenq": {
-    "period": "2026-07-26",
+    "period": "2026-10-25",
     "form": "10-Q",
-    "acc": "0001045810-26-000075",
-    "filed": "2026-08-26",
+    "acc": "0001045810-26-000101",
+    "filed": "2026-12-09",
     "vars": {
-      "non_marketable_securities": 51157.0,
-      "non_marketable_equity_end": 47898.0,
-      "marketable_equity_securities": 42783.0,
-      "accounts_receivable": 63059.0,
-      "inventories": 31575.0,
-      "gains_equity_securities_ytd": 23707.0,
-      "lps_guarantees_ai_clouds": 3529.0,
+      "non_marketable_securities": 65528.0,
+      "non_marketable_equity_end": 61650.0,
+      "marketable_equity_securities": 44219.0,
+      "accounts_receivable": 81033.0,
+      "inventories": 39724.0,
+      "gains_equity_securities_ytd": 25474.0,
+      "lps_guarantees_ai_clouds": null,
       "public_company_warrants": 4800.0,
-      "equity_method_infra_financiers_bn": 3.3,
-      "commit_supply_and_capacity_bn": 279.0,
-      "commit_cloud_service_agreements_bn": 29.0,
-      "commit_data_center_leases_not_commenced_bn": 25.0,
-      "commit_equity_investments_bn": 25.0,
-      "commit_capital_expenditures_bn": 8.0,
-      "commit_total_bn": 366.0
+      "equity_method_infra_financiers_bn": null,
+      "commit_supply_and_capacity_bn": 390.0,
+      "commit_cloud_service_agreements_bn": 28.0,
+      "commit_data_center_leases_not_commenced_bn": 74.0,
+      "commit_equity_investments_bn": 20.0,
+      "commit_capital_expenditures_bn": 6.0,
+      "commit_total_bn": 518.0
     },
     "text": {
       "capped_guarantees": [
-        "guarantees – In August 2026, we entered into guarantees, capped at a total of $ 105 billion, to provide credit support on a land, power, and shell buildout with affiliates of SB Energy Corp."
+        ", or SB Energy, capped at a total of $ 105 billion, to provide credit support on a land, power, and shell buildout with subsidiaries of SB Energy that are deemed to be VIEs, on behalf of a customer, an affiliate of OpenAI Group PBC, or OpenAI, related to leases for approximately 4."
       ],
       "direct_customer_concentration": [
-        "For the second quarter of fiscal year 2027, one direct customer represented 16 % of total revenue, which was primarily attributable to the Compute & Networking segment.",
-        "For the second quarter of fiscal year 2026, two direct customers represented 23 % and 16 % of total revenue, all of which was primarily attributable to the Compute & Networking segment.",
-        "For the second quarter of fiscal year 2027, one direct customer represented 16% of total revenue, which was primarily attributable to the Compute & Networking segment."
+        "For the third quarter of fiscal year 2027, three direct customers represented 14 %, 11 %, and 11 % of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+        "For the third quarter of fiscal year 2026, four direct customers represented 22 %, 15 %, 13 %, and 11 % of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+        "For the third quarter of fiscal year 2027, three direct customers represented 14%, 11%, and 11% of total revenue, all of which were primarily attributable to the Compute & Networking segment."
       ],
       "infra_financiers": [
-        "3 billion of investments in infrastructure financiers accounted for using the equity method as of July 26, 2026.",
-        "Equity investments – We committed to make certain equity investments in AI model makers, infrastructure financiers, and other private companies, subject to certain contingencies."
+        "9 billion of non-marketable securities in infrastructure financiers accounted for using the equity method as of October 25, 2026.",
+        "Equity investments – We committed to make certain equity investments in a frontier lab, infrastructure financiers, and other private companies, subject to certain contingencies.",
+        "We have made, and may continue to make, investments and commitments in our ecosystem to enhance our growth opportunities, cultivate our ecosystem, and strengthen our competitive position in frontier labs, infrastructure financiers, and other private companies."
       ],
       "mentions": {
-        "OpenAI": 8,
+        "OpenAI": 7,
         "Anthropic": 0,
         "xAI": 0,
         "SpaceX": 0,
@@ -1105,10 +1109,10 @@
     }
   },
   "counted": {
-    "4": 4,
+    "4": 5,
     "4/A": 1,
     "144": 2,
     "3": 1
   },
-  "last_poll": "2026-12-08T20:06:41"
+  "last_poll": "2026-12-09T18:13:05"
 }
