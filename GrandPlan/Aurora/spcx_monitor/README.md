@@ -68,14 +68,17 @@ weeks. Every manual pass now runs ALL of these, not just tape + EDGAR:
 2. **EDGAR** — issuer submissions feed (CIK 1181412) + S-1-family full-text
    search for Anthropic. Node feeds: Anthropic 2130357, Nvidia 1045810,
    Tesla 1318605, Alphabet 1652044, Amazon 1018724 (Amazon added 2026-12-03
-   at Héctor's request).
+   at Héctor's request), Oracle 1341439 (added 2026-12-16 at Héctor's
+   request; observable-only, question (u)).
 3. **Fixed press sweep** (one search each; record the driver of any |move| >
    2% or any volume > 1.25x, or write "no driver found"):
    SpaceX debt / financing / bonds · SpaceX CDS / credit spreads · SPCX lockup /
    unlock · SpaceX Q3 earnings date (arms the 1.3B tranche) · Starship next
    flight · Anthropic IPO / S-1 timing · Grain 800 MHz / spectrum M&A ·
    SPCX analyst notes · Amazon / AWS: Anthropic capacity, re:Invent, Ergo
-   (added 2026-12-03 at Héctor's request) · AI-driven cryptanalysis
+   (added 2026-12-03 at Héctor's request) · Oracle: OCI capacity, RPO,
+   bonds / CDS, financing, xAI/SpaceX links (added 2026-12-16 at Héctor's
+   request) · AI-driven cryptanalysis
    disclosures and PQC mandates (SI companies incl. Anthropic; Alphabet,
    Amazon; NSA/CISA/ONCD, NIST): record the driver only, no state effect
    (ruling P2, 2026-12-03; the 12-02 ONCD–NSA–CISA joint statement on
