@@ -69,7 +69,8 @@ weeks. Every manual pass now runs ALL of these, not just tape + EDGAR:
    search for Anthropic. Node feeds: Anthropic 2130357, Nvidia 1045810,
    Tesla 1318605, Alphabet 1652044, Amazon 1018724 (Amazon added 2026-12-03
    at Héctor's request), Oracle 1341439 (added 2026-12-16 at Héctor's
-   request; observable-only, question (u)).
+   request; observable-only, ruling (u)
+   2026-12-16: arms nothing without a filed SpaceX/xAI link).
 3. **Fixed press sweep** (one search each; record the driver of any |move| >
    2% or any volume > 1.25x, or write "no driver found"):
    SpaceX debt / financing / bonds · SpaceX CDS / credit spreads · SPCX lockup /
