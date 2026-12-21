@@ -3,9 +3,9 @@
   "carried_from": "2026-12-18",
   "analyst_note": "",
   "spot": {
-    "btc_usd": "$45,696.65 (2026-12-18 UTC close, Coinbase BTC-USD)",
-    "eth_usd": "$1,514.88 (2026-12-18 UTC close, Coinbase ETH-USD)",
-    "as_of": "2026-12-18 (Coinbase UTC daily close; MARKET grade)"
+    "btc_usd": "$46,402.85 (2026-12-20 UTC close, Coinbase BTC-USD)",
+    "eth_usd": "$1,540.26 (2026-12-20 UTC close, Coinbase ETH-USD)",
+    "as_of": "2026-12-20 (Coinbase UTC daily close; MARKET grade)"
   },
   "mechanisms": {
     "runs": {
