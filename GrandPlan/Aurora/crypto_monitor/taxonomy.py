@@ -38,6 +38,12 @@ Ruling of 2026-12-29 (Héctor accepted the proposed default, question (t)):
   Runs de-escalates to GREEN after two consecutive weeks of net BTC-ETF
   inflows with USDT and USDC daily closes >= 0.998 on both venues (Kraken,
   Coinbase).
+Rulings of 2026-12-29 (Héctor accepted the proposed defaults, (x) and (y)):
+  (x) a company-confirmed but unfiled custodian incident is not 'stress at
+  one node' until a filing reports it, or the custodian itself says customer
+  or ETF custody assets, or withdrawals, are affected · (y) the two USDC
+  venues for P1 and (t) are Kraken and Bitstamp (Coinbase has no USDC-USD
+  candles); USDT stays on Kraken and Coinbase.
 Still NOT ruled: the funding/OI 'stretched' levels; that threshold text stays
 qualitative until they are.
 """
