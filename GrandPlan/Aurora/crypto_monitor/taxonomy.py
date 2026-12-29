@@ -34,6 +34,10 @@ Ruling of 2026-12-04 (Héctor accepted the proposed default, question (o)):
   in progress'. 12-03 counts under (l) once a second independent source
   confirms it; 12-03 is not RED (the flush retraced, funding did not go
   deeply negative).
+Ruling of 2026-12-29 (Héctor accepted the proposed default, question (t)):
+  Runs de-escalates to GREEN after two consecutive weeks of net BTC-ETF
+  inflows with USDT and USDC daily closes >= 0.998 on both venues (Kraken,
+  Coinbase).
 Still NOT ruled: the funding/OI 'stretched' levels; that threshold text stays
 qualitative until they are.
 """

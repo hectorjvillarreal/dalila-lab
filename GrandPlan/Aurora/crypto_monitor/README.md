@@ -28,6 +28,7 @@ It has no price target, no fair value, no buy/sell and no expected return. An ou
   - (l): a realised liquidation cascade above the volume bar counts toward Fire Sales AMBER for 10 sessions after it ends (read as 10 UTC daily closes).
   - (m): "debt coming due" under mNAV ≤ 1 means a holder put or a maturity within 12 months.
 - (o), 2026-12-04: the liquidation-volume bar is $1.5B of liquidations in a 24h window, confirmed by two independent aggregators (Q3). It serves both (l) and RED's "cascade in progress". 12-03 counts under (l) once a second independent source confirms it; 12-03 is not RED.
+- (t), 2026-12-29: Runs de-escalates to GREEN after two consecutive weeks of net BTC-ETF inflows with USDT and USDC daily closes at or above 0.998 on both venues (Kraken, Coinbase). The alternative (hold AMBER to 01-05) is not adopted.
 - **Not yet ruled:** the funding/open-interest levels that count as "stretched". Until they are ruled, the threshold text is qualitative, and a pass that wants to escalate must propose the band as a question.
 
 ## Source grades
